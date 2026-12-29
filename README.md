@@ -1,4 +1,4 @@
-# Hint MCP Server
+# Hint Competitive Intelligence MCP Server
 
 **Know what your competitors are doing, and what to do about it, directly inside your AI agent.**
 
