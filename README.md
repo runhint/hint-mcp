@@ -5,6 +5,7 @@
 Hint is competitive intelligence for founders, product, sales and marketing teams. Connect Claude, ChatGPT, Claude Code, Codex, or any MCP client to your Hint workspace over a hosted, read-only remote MCP server (`https://api.runhint.com/mcp`) to ask what changed at your competitors, pull dated implications and recommended moves, and verify every claim with cited sources.
 
 - **Website:** [Hint competitive intelligence](https://runhint.com)
+- **Claude Directory:** [Hint Competitive Intelligence on Claude](https://claude.ai/directory/hint)
 - **Setup guide:** [Hint MCP setup guide](https://runhint.com/connect)
 - **Live example output (no sign-up):** [AI coding tools competitive radar](https://runhint.com/radar/ai-coding-tools)
 - **Pricing:** [Hint pricing](https://runhint.com/pricing)
@@ -24,6 +25,10 @@ Hint is competitive intelligence for founders, product, sales and marketing team
 Full per-client instructions (including a one-click Claude connector link and a copyable setup prompt) are available in the [Hint MCP setup guide](https://runhint.com/connect).
 
 ### Claude (claude.ai & Desktop)
+
+Install directly from the official **[Claude Directory listing for Hint Competitive Intelligence](https://claude.ai/directory/hint)** and sign in with your Hint account.
+
+Or add it manually:
 
 1. Open **Settings -> Connectors**.
 2. Choose **Add custom connector**, name it `Hint`, and paste:
