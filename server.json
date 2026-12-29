@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.runhint/mcp",
+  "title": "Hint",
+  "description": "Competitive intelligence MCP server: read tracked competitors, dated insights and cited updates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://runhint.com/connect",
+  "repository": {
+    "url": "https://github.com/runhint/hint-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://runhint.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://runhint.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.runhint.com/mcp"
+    }
+  ]
+}

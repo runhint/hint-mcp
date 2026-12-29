@@ -1,0 +1,4 @@
+*.pem
+.mcpregistry_*
+.DS_Store
+.env*
